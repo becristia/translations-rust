@@ -1,0 +1,18 @@
+[package]
+name = "translations-ffi"
+publish = false
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+version.workspace = true
+
+[lib]
+crate-type = ["staticlib", "cdylib"]
+
+[features]
+default = ["engine"]
+engine = ["dep:translations-engine"]
+
+[dependencies]
+translations = { path = "../translations" }
+translations-engine = { path = "../translations-engine", optional = true }

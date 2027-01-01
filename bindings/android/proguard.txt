@@ -1,0 +1,3 @@
+-keep class org.translationsrust.Native { *; }
+-keep class org.translationsrust.TranslationException { public <init>(int, int); }
+-keep class org.translationsrust.EngineError { public <init>(int, int, int, int, int, int, int, byte[], byte[][], byte[][]); }

@@ -1,0 +1,11 @@
+{
+  "name": "@translations/engine",
+  "version": "0.1.0",
+  "description": "Offline Mozilla Translations engine for OpenHarmony / HarmonyOS with N-API and Thread QoS.",
+  "main": "Index.ets",
+  "author": "translations-rust",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "libtranslations_ohos.so": "file:./src/main/cpp/types/libtranslations_ohos"
+  }
+}

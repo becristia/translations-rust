@@ -1,0 +1,8 @@
+{
+  "name": "entry",
+  "version": "0.1.0",
+  "description": "Two-tab offline translation example app (Translate + Offline Model Downloads)",
+  "dependencies": {
+    "@translations/engine": "file:../../../../target/harmony/translations-har"
+  }
+}

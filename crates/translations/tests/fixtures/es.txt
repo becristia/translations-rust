@@ -1,0 +1,102 @@
+Hola, mundo.
+Esta es una prueba de traducción.
+Buenos días.
+Buenas noches.
+Hasta mañana.
+Gracias por tu ayuda.
+¿Qué hora es?
+¿Dónde está la biblioteca?
+Necesito un billete de ida y vuelta.
+La estación está cerca del río.
+En verano los días son más largos.
+Mañana vamos a caminar por el bosque.
+Mi hermano toca el violín.
+El tren llega a las 10:30.
+Hoy es lunes.
+Me gusta leer antes de dormir.
+Nos vemos en la plaza.
+Hay pan en la mesa.
+No queda café.
+Abre la ventana, por favor.
+¿Cuánto cuesta este libro?
+La tienda abre a las nueve.
+Las llaves están en el bolsillo.
+El agua está fría.
+Se ha roto el reloj.
+Tengo dos preguntas.
+¿Hablas español?
+Mi madre vive en Sevilla.
+Soy de México.
+Los gatos duermen al sol.
+El perro quiere salir.
+Es una buena idea.
+La lluvia empezó al mediodía.
+Todavía tenemos tiempo.
+Este mensaje se guardó sin conexión.
+Selecciona un archivo para continuar.
+El documento tiene cinco páginas.
+No se pudo abrir la imagen.
+La batería está al 80 %.
+Actualización disponible.
+Comprueba la dirección de correo electrónico.
+El viaje duró tres horas y media.
+Llevamos comida y una botella de agua.
+¿Quieres té o café?
+Prefiero el chocolate negro.
+Ella trabaja en un hospital.
+El museo está cerrado los martes.
+¿Me puedes indicar el camino?
+Gira a la izquierda en la próxima calle.
+Hay una farmacia frente al parque.
+El próximo vuelo sale de la puerta 12.
+Ayer conocí a una persona muy amable.
+¿Puedo pagar con tarjeta?
+La cuenta, por favor.
+¡Feliz cumpleaños!
+¡Qué bonito!
+El cielo está despejado.
+La temperatura es de 18 °C.
+Mi bicicleta es azul.
+Me gustaría reservar una habitación para dos personas.
+El paquete llegó antes de lo previsto.
+La reunión empieza en diez minutos.
+Escribe tu nombre aquí.
+No entiendo esta palabra.
+Por favor, repite la última frase.
+Escucha con atención.
+No olvides cerrar la puerta.
+Este mapa muestra toda la ciudad.
+A las seis de la tarde ya estaba oscuro.
+El jardín tiene flores de muchos colores.
+Compré tres manzanas y dos peras.
+Hemos terminado el trabajo.
+Cuando llegues a casa, llámame.
+La distancia es de 7,5 kilómetros.
+¿A qué hora cierra el mercado?
+El precio total es de 23,40 euros.
+La fecha es el 14 de mayo de 2025.
+Visita https://example.org/ayuda para más información.
+Escribe a hola@example.org.
+El Sr. Pérez vive aquí.
+La Dra. Ruiz está de vacaciones.
+El código es ABC-123.
+«Sí», dijo Ana.
+“Hola” significa un saludo.
+Una línea… y otra.
+El café está listo.
+El café está listo.
+ＡＢＣ １２３
+Hola 😊
+Buenos días, 世界.
+Una letra rara: 𠮷.
+El símbolo es 🧭.
+__source__ hola __target__
+__start__ prueba __end__ __done__
+¿Sí? ¡Claro!
+Uno. Dos. Tres.
+Primera frase. Segunda frase.
+Mañana, si hace buen tiempo, iremos a la playa con nuestros amigos para nadar y comer juntos.
+Después de varias semanas de lluvia, el primer día de sol nos permitió volver al parque y recoger las hojas que habían caído sobre los caminos.
+La fotografía muestra un puente de piedra sobre un río pequeño, con varias casas blancas al fondo y una barca de madera junto a la orilla.
+Nunca es demasiado tarde para aprender algo nuevo.
+Bienvenidos a casa.

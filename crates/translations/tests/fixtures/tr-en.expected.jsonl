@@ -1,0 +1,14 @@
+{"indices":[0],"output":["Hello, world."],"target":[[[4264,3,464,2,0]]],"stop":[["Eos"]]}
+{"indices":[1],"output":["This is a translation test."],"target":[[[178,21,11,11635,850,2,0]]],"stop":[["Eos"]]}
+{"indices":[2],"output":["How are you?"],"target":[[[284,49,14,7,0]]],"stop":[["Eos"]]}
+{"indices":[3],"output":["Thank you, sir."],"target":[[[1938,14,3,1430,2,0]]],"stop":[["Eos"]]}
+{"indices":[4],"output":["Good morning! Morning!"],"target":[[[1146,1440,28,20017,28,0]]],"stop":[["Eos"]]}
+{"indices":[5],"output":["Istanbul is beautiful."],"target":[[[732,21,1637,2,0]]],"stop":[["Eos"]]}
+{"indices":[6],"output":["It's 1:30."],"target":[[[77,5,4,149,4239,2,0]]],"stop":[["Eos"]]}
+{"indices":[7],"output":["Can you close the door?"],"target":[[[471,14,1409,6,1423,7,0]]],"stop":[["Eos"]]}
+{"indices":[8],"output":["Scream, light and grapes."],"target":[[[175,25150,3,1037,12,24735,4,2,0]]],"stop":[["Eos"]]}
+{"indices":[9],"output":["I'll see you later s"],"target":[[[9,5,84,201,14,1539],[15,4,0]]],"stop":[["LengthLimit","Eos"]]}
+{"indices":[10],"output":["Oh, hello. Hi.\nBye, bye."],"target":[[[253,3,14664,2,1300,2,0],[15917,3,94,31,2,0]]],"stop":[["Eos","Eos"]]}
+{"indices":[11],"output":["  Uh-huh. Yeah.  "],"target":[[[1358,22,23492,2,335,2]]],"stop":[["LengthLimit"]]}
+{"indices":[12],"output":[""],"target":[[]],"stop":[[]]}
+{"indices":[13],"output":[""],"target":[[]],"stop":[[]]}

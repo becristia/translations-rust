@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/translations", "crates/translations-cli", "crates/translations-engine", "crates/translations-ffi"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.98"
+license = "Apache-2.0"
+version = "0.1.0"
+
+[profile.release]
+strip = "debuginfo"

@@ -1,0 +1,14 @@
+{"indices":[0],"output":["Hello world."],"target":[[[17549,593,264,0]]],"stop":[["Eos"]]}
+{"indices":[1],"output":["This is a translation test."],"target":[[[387,282,277,6259,1206,264,0]]],"stop":[["Eos"]]}
+{"indices":[2],"output":["- How are you?"],"target":[[[305,658,313,289,294,0]]],"stop":[["Eos"]]}
+{"indices":[3],"output":["Thank you for your help."],"target":[[[7109,289,271,322,571,264,0]]],"stop":[["Eos"]]}
+{"indices":[4],"output":["Today is Wednesday."],"target":[[[4102,282,14866,264,0]]],"stop":[["Eos"]]}
+{"indices":[5],"output":["There's a book on the table."],"target":[[[584,301,266,277,607,297,265,2140,264,0]]],"stop":[["Eos"]]}
+{"indices":[6],"output":["I'd see you tomorrow."],"target":[[[290,301,341,567,289,7093,264,0]]],"stop":[["Eos"]]}
+{"indices":[7],"output":["It's 10:15 a.m."],"target":[[[364,301,266,541,300,3132,277,264,371,264,0]]],"stop":[["Eos"]]}
+{"indices":[8],"output":["Good morning! Good morning! . 💗"],"target":[[[3276,3021,351,3276,3021,351,0],[298,264,298,30181,0]]],"stop":[["Eos","Eos"]]}
+{"indices":[9],"output":["Apple, island and å."],"target":[[[2109,263,4926,270,298,2188,264,0]]],"stop":[["Eos"]]}
+{"indices":[10],"output":["Hey.\nGoodbye."],"target":[[[6086,264,0],[3276,1191,287,264,0]]],"stop":[["Eos","Eos"]]}
+{"indices":[11],"output":["  Thank you.  "],"target":[[[7109,289,264,0]]],"stop":[["Eos"]]}
+{"indices":[12],"output":[""],"target":[[]],"stop":[[]]}
+{"indices":[13],"output":[""],"target":[[]],"stop":[[]]}

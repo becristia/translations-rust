@@ -1,0 +1,16 @@
+[package]
+name = "translations-engine"
+description = "Offline model catalog, routing and shared inference"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+translations = { version = "0.1.0", path = "../translations" }
+
+[features]
+diagnostics = ["translations/diagnostics"]
+
+[dev-dependencies]
+translations = { path = "../translations", features = ["test-injection"] }

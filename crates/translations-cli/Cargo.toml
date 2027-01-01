@@ -1,0 +1,15 @@
+[package]
+name = "translations-cli"
+publish = false
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+translations = { path = "../translations", features = ["diagnostics"] }
+serde_json = "1"
+
+[features]
+scalar = ["translations/scalar"]
+dotprod = ["translations/dotprod"]

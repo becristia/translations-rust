@@ -1,0 +1,14 @@
+{"input": "你好，世界。", "output": "Hello, world."}
+{"input": "这是一次翻译测试。", "output": "This is a translation test."}
+{"input": "今天是星期三。", "output": "Today is Wednesday."}
+{"input": "他昨天去图书馆借了一本新书。", "output": "I went to the library yesterday to borrow a new book."}
+{"input": "你想喝茶还是咖啡？", "output": "Do you want tea or coffee?"}
+{"input": "时间是 09:30。", "output": "The time is 09:30."}
+{"input": "软件版本 2.0 已发布。", "output": "Software version 2.0 has been released."}
+{"input": "离线翻译🙂", "output": "Offline translation 🙂"}
+{"input": "第一行。\n第二行。", "output": "The first line.\nThe second line."}
+{"input": "北京的春天，气温变化很快。", "output": "In the spring of Beijing, the temperature changes rapidly."}
+{"input": "今天天气很好。我们去公园吧！", "output": "The weather is good today.Let's go to the park!"}
+{"input": "  你好。\n", "output": "  Hi there.\n"}
+{"input": "", "output": ""}
+{"input": " \t\n", "output": ""}

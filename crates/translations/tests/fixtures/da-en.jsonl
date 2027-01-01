@@ -1,0 +1,14 @@
+{"input": "Hej verden.", "output": "Hello world."}
+{"input": "Dette er en oversættelsestest.", "output": "This is a translation test."}
+{"input": "Hvordan har du det?", "output": "- How are you?"}
+{"input": "Tak for din hjælp.", "output": "Thank you for your help."}
+{"input": "I dag er det onsdag.", "output": "Today is Wednesday."}
+{"input": "Der er en bog på bordet.", "output": "There's a book on the table."}
+{"input": "Vi ses i morgen.", "output": "I'd see you tomorrow."}
+{"input": "Klokken er 10:15.", "output": "It's 10:15 a.m."}
+{"input": "Godmorgen! ☕", "output": "Good morning! Good morning! . 💗"}
+{"input": "Æble, ø og å.", "output": "Apple, island and å."}
+{"input": "Hej.\nFarvel.", "output": "Hey.\nGoodbye."}
+{"input": "  Tak.  ", "output": "  Thank you.  "}
+{"input": "", "output": ""}
+{"input": " \t\n", "output": ""}

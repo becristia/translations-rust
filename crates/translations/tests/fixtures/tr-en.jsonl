@@ -1,0 +1,14 @@
+{"input": "Merhaba dünya.", "output": "Hello, world."}
+{"input": "Bu bir çeviri testidir.", "output": "This is a translation test."}
+{"input": "Nasılsın?", "output": "How are you?"}
+{"input": "Teşekkür ederim.", "output": "Thank you, sir."}
+{"input": "Günaydın!", "output": "Good morning! Morning!"}
+{"input": "İstanbul çok güzel.", "output": "Istanbul is beautiful."}
+{"input": "Saat 14:30.", "output": "It's 1:30."}
+{"input": "Kapıyı kapatır mısın?", "output": "Can you close the door?"}
+{"input": "Çığ, ışık ve üzüm.", "output": "Scream, light and grapes."}
+{"input": "Görüşürüz. 🧭", "output": "I'll see you later s"}
+{"input": "Merhaba.\nHoşça kal.", "output": "Oh, hello. Hi.\nBye, bye."}
+{"input": "  Evet.  ", "output": "  Uh-huh. Yeah.  "}
+{"input": "", "output": ""}
+{"input": " \t\n", "output": ""}

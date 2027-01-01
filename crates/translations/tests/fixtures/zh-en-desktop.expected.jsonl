@@ -1,0 +1,14 @@
+{"indices":[0],"output":["Hello, world."],"target":[[[25712,263,402,265,0]]],"stop":[["Eos"]]}
+{"indices":[1],"output":["This is a translation test."],"target":[[[373,275,273,8063,1816,265,0]]],"stop":[["Eos"]]}
+{"indices":[2],"output":["Today is Wednesday."],"target":[[[2836,275,6351,265,0]]],"stop":[["Eos"]]}
+{"indices":[3],"output":["I went to the library yesterday to borrow a new book."],"target":[[[294,1883,270,264,7790,8903,270,24766,273,368,1290,265,0]]],"stop":[["Eos"]]}
+{"indices":[4],"output":["Do you want tea or coffee?"],"target":[[[1119,298,554,6044,303,5167,304,0]]],"stop":[["Eos"]]}
+{"indices":[5],"output":["The time is 09:30."],"target":[[[284,364,275,3512,55039,265,0]]],"stop":[["Eos"]]}
+{"indices":[6],"output":["Software version 2.0 has been released."],"target":[[[6132,2496,10678,312,340,2762,265,0]]],"stop":[["Eos"]]}
+{"indices":[7],"output":["Offline translation 🙂"],"target":[[[20512,3327,8063,266,247,166,160,137,0]]],"stop":[["Eos"]]}
+{"indices":[8],"output":["The first line.\nThe second line."],"target":[[[284,411,1545,265,0],[284,908,1545,265,0]]],"stop":[["Eos","Eos"]]}
+{"indices":[9],"output":["In the spring of Beijing, the temperature changes rapidly."],"target":[[[320,264,7298,268,2861,263,264,3953,1500,5490,265,0]]],"stop":[["Eos"]]}
+{"indices":[10],"output":["The weather is good today.Let's go to the park!"],"target":[[[284,5389,275,574,899,265,0],[2917,299,272,711,270,264,6325,370,0]]],"stop":[["Eos","Eos"]]}
+{"indices":[11],"output":["  Hi there.\n"],"target":[[[9184,386,265,0]]],"stop":[["Eos"]]}
+{"indices":[12],"output":[""],"target":[[]],"stop":[[]]}
+{"indices":[13],"output":[""],"target":[[]],"stop":[[]]}

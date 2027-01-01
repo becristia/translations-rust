@@ -1,0 +1,14 @@
+{"input": "Hello, world.", "output": "你好,世界。"}
+{"input": "This is a translation test.", "output": "这是一个翻译测试。"}
+{"input": "Good morning.", "output": "今天早上好。"}
+{"input": "I would like to buy a ticket.", "output": "我想买一张票。"}
+{"input": "Can I pay by card?", "output": "我可以通过卡支付吗?"}
+{"input": "Please open the window.", "output": "请打开窗户。"}
+{"input": "The train leaves at 8:30.", "output": "火车在8点半开车。"}
+{"input": "Hello, 世界.", "output": "你好, [ [ [ [ [ [ [ [ [ "}
+{"input": "Welcome! 😊", "output": "欢迎! 😊"}
+{"input": "The library is closed on Sundays.", "output": "图书馆在周日关闭。"}
+{"input": "First line.\nSecond line.", "output": "第一行。\n第二行。"}
+{"input": "  Thank you.\n", "output": "  谢谢。\n"}
+{"input": "", "output": ""}
+{"input": " \t\n", "output": ""}

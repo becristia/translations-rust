@@ -1,0 +1,114 @@
+{"input": "Hola, mundo.", "output": "Hi, world."}
+{"input": "Esta es una prueba de traducción.", "output": "This is a translation test."}
+{"input": "Hola, mundo.\nEsta es una prueba de traducción.\n", "output": "Hi, world.\nThis is a translation test.\n"}
+{"input": "", "output": ""}
+{"input": "  \t\n", "output": ""}
+{"input": "  Hola, mundo.  \n", "output": "  Hi, world.  \n"}
+{"input": "Buenos días.", "output": "Good morning."}
+{"input": "Buenas noches.", "output": "Good night."}
+{"input": "Hasta mañana.", "output": "See you tomorrow."}
+{"input": "Gracias por tu ayuda.", "output": "Thanks for your help."}
+{"input": "¿Qué hora es?", "output": "What time is it?"}
+{"input": "¿Dónde está la biblioteca?", "output": "Where is the library?"}
+{"input": "Necesito un billete de ida y vuelta.", "output": "I need a round trip ticket."}
+{"input": "La estación está cerca del río.", "output": "The station is close to the river."}
+{"input": "En verano los días son más largos.", "output": "In summer the days are longer."}
+{"input": "Mañana vamos a caminar por el bosque.", "output": "Tomorrow we're going to walk in the woods."}
+{"input": "Mi hermano toca el violín.", "output": "My brother plays the violin."}
+{"input": "El tren llega a las 10:30.", "output": "The train arrives at 10:30."}
+{"input": "Hoy es lunes.", "output": "Today is Monday."}
+{"input": "Me gusta leer antes de dormir.", "output": "I like to read before bed."}
+{"input": "Nos vemos en la plaza.", "output": "See you in the square."}
+{"input": "Hay pan en la mesa.", "output": "There's bread on the table."}
+{"input": "No queda café.", "output": "There's no coffee left."}
+{"input": "Abre la ventana, por favor.", "output": "Open the window, please."}
+{"input": "¿Cuánto cuesta este libro?", "output": "How much does this book cost?"}
+{"input": "La tienda abre a las nueve.", "output": "The store opens at nine."}
+{"input": "Las llaves están en el bolsillo.", "output": "The keys are in the pocket."}
+{"input": "El agua está fría.", "output": "The water is cold."}
+{"input": "Se ha roto el reloj.", "output": "The clock has been broken."}
+{"input": "Tengo dos preguntas.", "output": "I have two questions."}
+{"input": "¿Hablas español?", "output": "Do you speak Spanish?"}
+{"input": "Mi madre vive en Sevilla.", "output": "My mother lives in Seville."}
+{"input": "Soy de México.", "output": "I'm from Mexico."}
+{"input": "Los gatos duermen al sol.", "output": "Cats sleep in the sun."}
+{"input": "El perro quiere salir.", "output": "The dog wants to go out."}
+{"input": "Es una buena idea.", "output": "It's a good idea."}
+{"input": "La lluvia empezó al mediodía.", "output": "The rain started at noon."}
+{"input": "Todavía tenemos tiempo.", "output": "We still have time."}
+{"input": "Este mensaje se guardó sin conexión.", "output": "This message was saved offline."}
+{"input": "Selecciona un archivo para continuar.", "output": "Select a file to continue."}
+{"input": "El documento tiene cinco páginas.", "output": "The document has five pages."}
+{"input": "No se pudo abrir la imagen.", "output": "The image could not be opened."}
+{"input": "La batería está al 80 %.", "output": "The battery is 80%."}
+{"input": "Actualización disponible.", "output": "Update available."}
+{"input": "Comprueba la dirección de correo electrónico.", "output": "Check the email address."}
+{"input": "El viaje duró tres horas y media.", "output": "The trip took three and a half hours."}
+{"input": "Llevamos comida y una botella de agua.", "output": "We bring food and a bottle of water."}
+{"input": "¿Quieres té o café?", "output": "Do you want tea or coffee?"}
+{"input": "Prefiero el chocolate negro.", "output": "I prefer dark chocolate."}
+{"input": "Ella trabaja en un hospital.", "output": "She works in a hospital."}
+{"input": "El museo está cerrado los martes.", "output": "The museum is closed on Tuesdays."}
+{"input": "¿Me puedes indicar el camino?", "output": "Can you tell me the way?"}
+{"input": "Gira a la izquierda en la próxima calle.", "output": "Turn left on the next street."}
+{"input": "Hay una farmacia frente al parque.", "output": "There's a pharmacy in front of the park."}
+{"input": "El próximo vuelo sale de la puerta 12.", "output": "The next flight leaves gate 12."}
+{"input": "Ayer conocí a una persona muy amable.", "output": "Yesterday I met a very kind person."}
+{"input": "¿Puedo pagar con tarjeta?", "output": "Can I pay by card?"}
+{"input": "La cuenta, por favor.", "output": "The bill, please."}
+{"input": "¡Feliz cumpleaños!", "output": "Happy birthday!"}
+{"input": "¡Qué bonito!", "output": "How nice!"}
+{"input": "El cielo está despejado.", "output": "The sky is clear."}
+{"input": "La temperatura es de 18 °C.", "output": "The temperature is 18 °C."}
+{"input": "Mi bicicleta es azul.", "output": "My bike is blue."}
+{"input": "Me gustaría reservar una habitación para dos personas.", "output": "I would like to book a room for two people."}
+{"input": "El paquete llegó antes de lo previsto.", "output": "The package arrived earlier than planned."}
+{"input": "La reunión empieza en diez minutos.", "output": "The meeting starts in ten minutes."}
+{"input": "Escribe tu nombre aquí.", "output": "Write your name here."}
+{"input": "No entiendo esta palabra.", "output": "I don't understand this word."}
+{"input": "Por favor, repite la última frase.", "output": "Please repeat the last sentence."}
+{"input": "Escucha con atención.", "output": "Listen carefully."}
+{"input": "No olvides cerrar la puerta.", "output": "Don't forget to close the door."}
+{"input": "Este mapa muestra toda la ciudad.", "output": "This map shows the whole city."}
+{"input": "A las seis de la tarde ya estaba oscuro.", "output": "At six in the afternoon it was already dark."}
+{"input": "El jardín tiene flores de muchos colores.", "output": "The garden has flowers of many colors."}
+{"input": "Compré tres manzanas y dos peras.", "output": "I bought three blocks and two pears."}
+{"input": "Hemos terminado el trabajo.", "output": "We're done the work."}
+{"input": "Cuando llegues a casa, llámame.", "output": "When you get home, call me."}
+{"input": "La distancia es de 7,5 kilómetros.", "output": "The distance is 7.5 kilometers."}
+{"input": "¿A qué hora cierra el mercado?", "output": "What time does the market close?"}
+{"input": "El precio total es de 23,40 euros.", "output": "The total price is 23.40 euros."}
+{"input": "La fecha es el 14 de mayo de 2025.", "output": "The date is May 14, 2025."}
+{"input": "Visita https://example.org/ayuda para más información.", "output": "Visit https://example.org/help for more information."}
+{"input": "Escribe a hola@example.org.", "output": "Write to hola@example.org."}
+{"input": "El Sr. Pérez vive aquí.", "output": "Mr. Perez lives here."}
+{"input": "La Dra. Ruiz está de vacaciones.", "output": "The Dr. Ruiz's on vacation."}
+{"input": "El código es ABC-123.", "output": "The code is ABC-123."}
+{"input": "«Sí», dijo Ana.", "output": "“Yes,” Ana said."}
+{"input": "“Hola” significa un saludo.", "output": "“Hello” means a greeting."}
+{"input": "Una línea… y otra.", "output": "One line... and another."}
+{"input": "El café está listo.", "output": "Coffee is ready."}
+{"input": "El café está listo.", "output": "Coffee is ready."}
+{"input": "ＡＢＣ １２３", "output": "ABC 123"}
+{"input": "Hola 😊", "output": "Hello 😊"}
+{"input": "Buenos días, 世界.", "output": "Good morning, 世界."}
+{"input": "Una letra rara: 𠮷.", "output": "A rare letter: 𠮷."}
+{"input": "El símbolo es 🧭.", "output": "The symbol is 🧭."}
+{"input": "__source__ hola __target__", "output": "snattling it s"}
+{"input": "__start__ prueba __end__ __done__", "output": "snoftproof snoft"}
+{"input": "¿Sí? ¡Claro!", "output": "Yes? Clear!"}
+{"input": "Uno. Dos. Tres.", "output": "One. Two. Three."}
+{"input": "Primera frase. Segunda frase.", "output": "First sentence. Second sentence."}
+{"input": "Mañana, si hace buen tiempo, iremos a la playa con nuestros amigos para nadar y comer juntos.", "output": "Tomorrow, if the weather is good, we will go to the beach with our friends for swimming and eating together."}
+{"input": "Después de varias semanas de lluvia, el primer día de sol nos permitió volver al parque y recoger las hojas que habían caído sobre los caminos.", "output": "After several weeks of rain, the first day of the sun allowed us to return to the park and collect the leaves that had fallen on the roads."}
+{"input": "La fotografía muestra un puente de piedra sobre un río pequeño, con varias casas blancas al fondo y una barca de madera junto a la orilla.", "output": "The photograph shows a stone bridge over a small river, with several white houses in the background and a wooden boat by the shore."}
+{"input": "Nunca es demasiado tarde para aprender algo nuevo.", "output": "It’s never too late to learn something new."}
+{"input": "Bienvenidos a casa.", "output": "Welcome home."}
+{"input": "\n\nGracias.\n\nHasta mañana.\n", "output": "\n\nThanks.\n\nSee you tomorrow.\n"}
+{"input": "Hola.\tAdiós.", "output": "Hello.\tGoodbye."}
+{"input": "  Hola.   ¿Cómo estás?   ", "output": "  Hello.   How are you?   "}
+{"input": "casacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasacasa", "output": "casacasacasacasacasacasacasacasacasacasacasacasacasacasacasacousacoussacouscassacouscassacouscassacouscassacouscassacouscassacouscassacouscassacousesacoussacesacoussacoussacoussacouscassacouscassacoussacouscassacouscassacousesacousesacouscassacousesacousesacousesacousesacousacassacoussacoussacesacassacoussacousacousesacousesacousacoussacouscasacouscassacousesacoussacoussacoussacoussacoussacouscassacouscassacouscassacouscassacouscassacouscassacousesacoussacousesacousesacousesacoussacacassacouscassacoussacouscassacouscassacouscassacouscassacouscassacousesacousesacousescassacoussacoussacesacouseshomesacousacousacousacousesacousacousehousesacousesacousesacousacousesacousesacousacacasacasacasacousacousesacousecassacousesacousesacousesacousesacousesacouse"}
+{"input": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la", "output": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la"}
+{"input": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la", "output": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la"}
+{"input": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la", "output": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la lathe"}
+{"input": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la", "output": "la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la lathe"}

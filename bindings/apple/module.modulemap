@@ -1,0 +1,5 @@
+module CTranslations {
+    header "translations.h"
+    header "translations_engine.h"
+    export *
+}
